@@ -4,7 +4,7 @@ Repositório local com material **somente da Tudy Vieira**, exportado da planilh
 
 - Planilha de origem: `TUDY VIEIRA CKB` (`1MlG0bc7SwzAa4spkGc96fLm4BLTWY0tbSabwlFO7QqU`)
 - Exportação: 2026-12-25
-- Status: estrutura local; **ainda não enviado ao GitHub**.
+- Status: enviado ao GitHub em 2026-12-26, com relatório de domínios.
 
 ## Conteúdo
 
@@ -21,3 +21,4 @@ Repositório local com material **somente da Tudy Vieira**, exportado da planilh
   - [`ckb/10-fontes/`](ckb/10-fontes/) — Fontes: Fontes consultadas e log de construção
 
 Cada aba da planilha virou um arquivo `.md` (tabela Markdown ou lista) e um `.csv` quando é tabela, com fontes/links mantidos. A pasta `ckb/09-concorrencia/` é provisória (estudo em andamento).
+  - [`ckb/11-dominios/`](ckb/11-dominios/) — Domínios: scan de tudyvieira.com.br, tudyvieira.net.br, tudyvieira.com e raiox.online, subdomínios, histórico e fontes
